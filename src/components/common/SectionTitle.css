@@ -1,0 +1,37 @@
+.section-title{
+    margin-bottom:60px;
+}
+
+.section-title.center{
+    text-align:center;
+}
+
+.section-title.left{
+    text-align:left;
+}
+
+.section-title span{
+    color:#C9A227;
+    font-weight:700;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    display:block;
+    margin-bottom:15px;
+}
+
+.section-title h2{
+    font-size:48px;
+    color:#111;
+    margin-bottom:20px;
+    line-height:1.2;
+}
+
+.section-title p{
+    max-width:700px;
+    color:#666;
+    line-height:1.8;
+}
+
+.section-title.center p{
+    margin:0 auto;
+}

@@ -1,0 +1,62 @@
+.businesses{
+    padding:120px 8%;
+    background:#f8f8f8;
+}
+
+.businesses h2{
+    text-align:center;
+    font-size:52px;
+    margin-bottom:15px;
+}
+
+.businesses>p{
+    text-align:center;
+    color:#666;
+    font-size:20px;
+    margin-bottom:60px;
+}
+
+.business-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.business-card{
+    background:white;
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.business-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 30px 60px rgba(0,0,0,.15);
+}
+
+.business-card h3{
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.business-card p{
+    color:#666;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.business-card button{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    background:black;
+    color:white;
+    cursor:pointer;
+    font-size:17px;
+    transition:.3s;
+}
+
+.business-card button:hover{
+    background:#C9A227;
+}

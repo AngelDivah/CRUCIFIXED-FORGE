@@ -1,0 +1,724 @@
+/* ===================================================
+   MOMENTO VIVERE ICE CREAM
+   PART 1
+   Hero + Products
+=================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --primary:#010630;
+    --secondary:#0077ff;
+    --gold:#C9A227;
+    --light:#f8f9fc;
+    --dark:#111;
+    --white:#fff;
+    --text:#666;
+
+}
+
+/* ==========================
+        HERO
+========================== */
+
+.ice-hero{
+
+    position:relative;
+    width:100%;
+    height:95vh;
+    overflow:hidden;
+
+}
+
+.ice-hero-image{
+
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    animation:heroZoom 12s ease-in-out infinite;
+
+}
+
+.ice-overlay{
+
+    position:absolute;
+    inset:0;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.62),
+        rgba(0,0,0,.62)
+    );
+
+}
+
+.ice-hero-content{
+
+    position:absolute;
+
+    top:50%;
+    left:8%;
+
+    transform:translateY(-50%);
+
+    max-width:700px;
+
+    color:white;
+
+    z-index:2;
+
+}
+
+.ice-tag{
+
+    display:inline-block;
+
+    color:var(--gold);
+
+    letter-spacing:3px;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.ice-hero-content h1{
+
+    font-size:70px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.ice-hero-content p{
+
+    font-size:21px;
+
+    line-height:1.8;
+
+    color:#ddd;
+
+    margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+}
+
+.secondary-btn{
+
+    text-decoration:none;
+
+    color:white;
+
+    padding:15px 35px;
+
+    border:2px solid white;
+
+    border-radius:50px;
+
+    transition:.35s;
+
+}
+
+.secondary-btn:hover{
+
+    background:white;
+
+    color:var(--primary);
+
+}
+
+/* ==========================
+        SECTION TITLE
+========================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:70px;
+
+}
+
+.section-title span{
+
+    color:var(--gold);
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    display:block;
+
+    margin-bottom:12px;
+
+}
+
+.section-title h2{
+
+    font-size:48px;
+
+    color:var(--primary);
+
+    margin-bottom:18px;
+
+}
+
+.section-title p{
+
+    color:var(--text);
+
+    font-size:19px;
+
+    max-width:700px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+/* ==========================
+        PRODUCTS
+========================== */
+
+.products-section{
+
+    padding:110px 8%;
+
+    background:var(--light);
+
+}
+
+.products-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+
+}
+
+.product-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 18px 45px rgba(0,0,0,.08);
+
+    transition:.4s;
+
+}
+
+.product-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 55px rgba(0,0,0,.15);
+
+}
+
+.product-card img{
+
+    width:100%;
+
+    height:260px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.product-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.product-content{
+
+    padding:28px;
+
+}
+
+.category{
+
+    display:inline-block;
+
+    background:rgba(201,162,39,.12);
+
+    color:var(--gold);
+
+    padding:8px 18px;
+
+    border-radius:40px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.product-content h3{
+
+    color:var(--primary);
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.product-content p{
+
+    color:var(--text);
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+
+}
+
+.product-content h4{
+
+    color:var(--secondary);
+
+    font-size:28px;
+
+    margin-bottom:25px;
+
+}
+
+.order-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    background:var(--primary);
+
+    color:white;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    transition:.35s;
+
+}
+
+.order-btn:hover{
+
+    background:var(--gold);
+
+}
+
+/* ==========================
+        HERO ANIMATION
+========================== */
+
+@keyframes heroZoom{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.08);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+/* ===================================================
+   MOMENTO VIVERE ICE CREAM
+   PART 2
+   Services • Why Choose Us • CTA • Responsive
+===================================================*/
+
+/* ==========================
+        SERVICES
+========================== */
+
+.services{
+
+    padding:110px 8%;
+
+    background:white;
+
+}
+
+.service-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.service-card{
+
+    background:var(--light);
+
+    padding:45px 30px;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+    font-size:45px;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.service-card h3{
+
+    margin:20px 0 15px;
+
+    font-size:25px;
+
+}
+
+.service-card p{
+
+    line-height:1.7;
+
+    font-size:17px;
+
+}
+
+/* ==========================
+      WHY CHOOSE US
+========================== */
+
+.why-ice{
+
+    padding:110px 8%;
+
+    background:var(--light);
+
+}
+
+.why-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+
+    margin-top:60px;
+
+}
+
+.why-grid div{
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.why-grid div:hover{
+
+    transform:translateY(-8px);
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+/* ==========================
+          CTA
+========================== */
+
+.ice-cta{
+
+    padding:120px 8%;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(
+
+        rgba(1,6,48,.92),
+
+        rgba(1,6,48,.92)
+
+    ),
+
+    url("../assets/images/icecream.png");
+
+    background-size:cover;
+
+    background-position:center;
+
+    color:white;
+
+}
+
+.ice-cta h2{
+
+    font-size:54px;
+
+    margin-bottom:20px;
+
+}
+
+.ice-cta p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:1.8;
+
+    color:#ddd;
+
+    margin-bottom:40px;
+
+}
+
+.ice-cta button{
+
+    font-size:18px;
+
+    padding:18px 42px;
+
+}
+
+/* ==========================
+        RESPONSIVE
+========================== */
+
+@media(max-width:992px){
+
+    .ice-hero-content h1{
+
+        font-size:56px;
+
+    }
+
+    .section-title h2{
+
+        font-size:40px;
+
+    }
+
+    .ice-cta h2{
+
+        font-size:42px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .ice-hero{
+
+        height:85vh;
+
+    }
+
+    .ice-hero-content{
+
+        left:6%;
+        right:6%;
+
+        max-width:100%;
+
+    }
+
+    .ice-hero-content h1{
+
+        font-size:42px;
+
+    }
+
+    .ice-hero-content p{
+
+        font-size:18px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+    }
+
+    .secondary-btn{
+
+        text-align:center;
+
+    }
+
+    .section-title h2{
+
+        font-size:34px;
+
+    }
+
+    .section-title p{
+
+        font-size:17px;
+
+    }
+
+    .products-section,
+    .services,
+    .why-ice,
+    .ice-cta{
+
+        padding:80px 6%;
+
+    }
+
+    .ice-cta h2{
+
+        font-size:34px;
+
+    }
+
+    .ice-cta p{
+
+        font-size:17px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .ice-tag{
+
+        font-size:12px;
+
+        letter-spacing:2px;
+
+    }
+
+    .ice-hero-content h1{
+
+        font-size:34px;
+
+    }
+
+    .product-content h3{
+
+        font-size:24px;
+
+    }
+
+    .product-content h4{
+
+        font-size:24px;
+
+    }
+
+}
+
+/* ==========================
+      SMOOTH HOVER EFFECTS
+========================== */
+
+.product-card,
+.service-card,
+.why-grid div{
+
+    transition:
+    transform .35s ease,
+    box-shadow .35s ease,
+    background .35s ease,
+    color .35s ease;
+
+}
+
+.product-card:hover{
+
+    box-shadow:0 30px 60px rgba(0,0,0,.18);
+
+}
+
+.service-card:hover{
+
+    box-shadow:0 25px 45px rgba(1,6,48,.25);
+
+}
+
+.why-grid div:hover{
+
+    box-shadow:0 25px 45px rgba(1,6,48,.22);
+
+}

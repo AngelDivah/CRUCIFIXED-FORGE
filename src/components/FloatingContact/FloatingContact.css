@@ -1,0 +1,67 @@
+.floating-contact{
+    position:fixed;
+    right:30px;
+    bottom:110px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    z-index:999;
+}
+
+.floating-contact a{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#010630;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:22px;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,.15);
+
+    transition:
+        transform .35s,
+        background .35s,
+        box-shadow .35s;
+}
+
+.floating-contact a:hover{
+
+    background:#C9A227;
+
+    transform:
+        translateY(-6px)
+        scale(1.08);
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,.25);
+}
+
+.floating-contact a:active{
+
+    transform:scale(.95);
+
+}
+
+@media(max-width:768px){
+
+    .floating-contact{
+
+        right:20px;
+        bottom:100px;
+
+    }
+
+    .floating-contact a{
+
+        width:55px;
+        height:55px;
+        font-size:20px;
+
+    }
+
+}

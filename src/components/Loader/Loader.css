@@ -1,0 +1,41 @@
+.loader{
+    position:fixed;
+    inset:0;
+    background:#010630;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.loader h1{
+    color:white;
+    letter-spacing:4px;
+    margin-bottom:30px;
+}
+
+.loading-line{
+    width:220px;
+    height:4px;
+    background:rgba(255,255,255,.2);
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.loading-fill{
+    width:0%;
+    height:100%;
+    background:#C9A227;
+    animation:loading 1.5s ease forwards;
+}
+
+@keyframes loading{
+    from{
+        width:0%;
+    }
+
+    to{
+        width:100%;
+    }
+}

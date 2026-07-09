@@ -1,0 +1,281 @@
+.shoe-hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("../assets/images/icecream.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+}
+
+.shoe-content{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    color:white;
+}
+
+.shoe-content span{
+    color:#C9A227;
+    letter-spacing:3px;
+    font-weight:bold;
+}
+
+.shoe-content h1{
+    font-size:72px;
+    margin:20px 0;
+    line-height:1.1;
+}
+
+.shoe-content p{
+    max-width:600px;
+    color:#ddd;
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.shoe-content button{
+    padding:18px 40px;
+    border:none;
+    background:#C9A227;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.shoe-content button:hover{
+    transform:translateY(-4px);
+    background:#b38f1d;
+}
+.collection{
+    padding:100px 8%;
+    text-align:center;
+    background:#f8f8f8;
+}
+
+.collection span{
+    color:#C9A227;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.collection h2{
+    font-size:48px;
+    margin:20px 0 60px;
+}
+
+.collection-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.shoe-card{
+    background:white;
+    padding:40px 30px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.shoe-card:hover{
+    transform:translateY(-12px);
+    box-shadow:0 25px 50px rgba(0,0,0,.15);
+}
+
+.shoe-card h3{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.shoe-card p{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:25px;
+}
+
+.shoe-card button{
+    background:#C9A227;
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.shoe-card button:hover{
+    background:#b38f1d;
+}
+.craftsmanship{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    align-items:center;
+    gap:60px;
+    padding:120px 8%;
+}
+
+.craft-text span{
+    color:#C9A227;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.craft-text h2{
+    font-size:48px;
+    margin:20px 0;
+}
+
+.craft-text p{
+    color:#666;
+    line-height:1.9;
+    margin-bottom:35px;
+}
+
+.craft-text button{
+    background:#010630;
+    color:white;
+    border:none;
+    padding:16px 34px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.craft-text button:hover{
+    background:#0077ff;
+}
+
+.image-placeholder{
+    height:500px;
+    border-radius:20px;
+    background:#e5e5e5;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    color:#666;
+}
+.testimonials{
+    padding:100px 8%;
+    background:#010630;
+    color:white;
+    text-align:center;
+}
+
+.testimonials span{
+    color:#C9A227;
+    letter-spacing:3px;
+    font-weight:bold;
+}
+
+.testimonials h2{
+    font-size:48px;
+    margin:20px 0 60px;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.testimonial-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    border-radius:20px;
+    transition:.35s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-10px);
+    background:rgba(255,255,255,.15);
+}
+
+.testimonial-card p{
+    line-height:1.8;
+    color:#ddd;
+    margin-bottom:20px;
+}
+
+.testimonial-card h4{
+    color:#C9A227;
+}
+.shoe-gallery{
+    padding:100px 8%;
+    text-align:center;
+    background:white;
+}
+
+.shoe-gallery span{
+    color:#C9A227;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.shoe-gallery h2{
+    font-size:48px;
+    margin:20px 0 60px;
+}
+
+.gallery-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.gallery-item{
+    height:300px;
+    border-radius:20px;
+    background:#ececec;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:24px;
+    color:#666;
+    transition:.35s;
+}
+
+.gallery-item:hover{
+    transform:scale(1.03);
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+.shoe-cta{
+    padding:120px 8%;
+    text-align:center;
+    background:linear-gradient(135deg,#010630,#03215f);
+    color:white;
+}
+
+.shoe-cta h2{
+    font-size:52px;
+    margin-bottom:20px;
+}
+
+.shoe-cta p{
+    max-width:700px;
+    margin:0 auto 40px;
+    line-height:1.8;
+    color:#ddd;
+    font-size:20px;
+}
+
+.shoe-cta button{
+    padding:18px 45px;
+    background:#C9A227;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.shoe-cta button:hover{
+    background:#b38f1d;
+    transform:translateY(-5px);
+}

@@ -1,0 +1,210 @@
+/* ===========================
+   NAVBAR
+=========================== */
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:24px 8%;
+    background:transparent;
+    transition:all .35s ease;
+    z-index:1000;
+}
+
+.navbar.scrolled{
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+    padding:18px 8%;
+}
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:700;
+    letter-spacing:2px;
+    transition:.35s;
+}
+
+.navbar.scrolled .logo{
+    color:#010630;
+}
+
+/* ===========================
+   NAVIGATION LINKS
+=========================== */
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:45px;
+}
+
+.nav-links a{
+    position:relative;
+    color:white;
+    text-decoration:none;
+    font-size:17px;
+    font-weight:500;
+    transition:.35s;
+}
+
+.navbar.scrolled .nav-links a{
+    color:#010630;
+}
+
+/* Underline Animation */
+
+.nav-links a::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0%;
+    height:2px;
+    background:#C9A227;
+    transition:.35s;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after{
+    width:100%;
+}
+
+.nav-links a:hover{
+    color:#C9A227;
+}
+
+.nav-links a.active{
+    color:#C9A227;
+    font-weight:600;
+}
+
+.navbar.scrolled .nav-links a.active{
+    color:#C9A227;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.quote-btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:50px;
+    background:#C9A227;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:600;
+    transition:.35s;
+}
+
+.quote-btn:hover{
+    background:white;
+    color:#010630;
+    transform:translateY(-3px);
+}
+
+.navbar.scrolled .quote-btn{
+    background:#010630;
+    color:white;
+}
+
+.navbar.scrolled .quote-btn:hover{
+    background:#C9A227;
+}
+
+/* ===========================
+   MOBILE MENU ICON
+=========================== */
+
+.menu-toggle{
+    display:none;
+    font-size:32px;
+    color:white;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.navbar.scrolled .menu-toggle{
+    color:#010630;
+}
+
+/* ===========================
+   TABLET & MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .menu-toggle{
+        display:block;
+    }
+
+    .quote-btn{
+        display:none;
+    }
+
+    .nav-links{
+        position:absolute;
+        top:100%;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        align-items:center;
+        gap:28px;
+        padding:35px 0;
+
+        box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+        transform:translateY(-20px);
+        opacity:0;
+        visibility:hidden;
+
+        transition:.35s;
+    }
+
+    .nav-links.active{
+        transform:translateY(0);
+        opacity:1;
+        visibility:visible;
+    }
+
+    .nav-links a{
+        color:#010630;
+        font-size:18px;
+    }
+
+}
+
+/* ===========================
+   SMALL PHONES
+=========================== */
+
+@media(max-width:480px){
+
+    .logo{
+        font-size:22px;
+        letter-spacing:1px;
+    }
+
+    .navbar{
+        padding:20px 6%;
+    }
+
+    .navbar.scrolled{
+        padding:16px 6%;
+    }
+
+}
